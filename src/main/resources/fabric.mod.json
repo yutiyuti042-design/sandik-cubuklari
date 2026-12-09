@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "sandikcubuklari",
+  "version": "${version}",
+  "name": "Sandık Çubukları",
+  "description": "Sandık, shulker ve end sandığına ince çizgiler çizer.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["sandikcubuklari.SandikCubuklari"]
+  },
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "*",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
